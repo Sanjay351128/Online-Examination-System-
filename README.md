@@ -118,6 +118,8 @@ a new system or to document an existing process. Sequence diagrams are sometimes
 
 # DIAGRAM:
 
+<img width="1520" height="805" alt="image" src="https://github.com/user-attachments/assets/f88c9690-1255-4ac2-b36d-302d8418663b" />
+
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
